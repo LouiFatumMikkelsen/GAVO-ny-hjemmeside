@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="da">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gavo – Hero layout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css" />
+</head>
+
+<body>
+<header class="topbar">
+    <div class="wrap topbar__inner">
+        <a class="brand" href="#" aria-label="Brand">
+            <img src="Skærmbillede%202026-02-16%20kl.%2000.32.12.png" alt="Logo Gavo">
+        </a>
+
+        <nav class="nav" aria-label="Navigation">
+            <a href="#about">About</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+
+
+    </div>
+</header>
+
+<main>
+
+
+
+    <section class="hero">
+        <div class="wrap hero__grid">
+            <!-- Left copy -->
+            <div class="hero__copy">
+                <h1 class="hero__title">
+                    Alle dine gavekort.<br/>Ét sted.
+                </h1>
+                <p class="hero__lead">
+                    Gavo samler dine fysiske og digitale gavekort ét sted.
+                    Find dem på sekunder – og slip for at lede igen.
+                </p>
+
+                <a class="btnPrimary" href="#download">Download</a>
+            </div>
+
+            <!-- Right visual -->
+            <div class="hero__visual" aria-label="App preview">
+                <!-- Decorative background -->
+                <div class="bg">
+                    <div class="bg__blue" aria-hidden="true"></div>
+                    <div class="bg__pink" aria-hidden="true"></div>
+
+                    <!-- Floating small shapes -->
+                    <span class="shape shape--sq1" aria-hidden="true"></span>
+                    <span class="shape shape--sq2" aria-hidden="true"></span>
+                    <span class="shape shape--sq3" aria-hidden="true"></span>
+                    <span class="shape shape--c1" aria-hidden="true"></span>
+                    <span class="shape shape--c2" aria-hidden="true"></span>
+                    <span class="shape shape--c3" aria-hidden="true"></span>
+                </div>
+
+                <!-- Phone image (you replace only this file) -->
+                <div class="phone">
+                    <img src="IMG_1089.PNG" alt="App screenshot" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="sectionWrap">
+        <div class="wrap">
+
+            <div class="sectionCard">
+
+                <!-- live count -->
+                <section class="gavoPulseCount" id="live">
+                    <div class="wrap gavoPulseCount__inner">
+                        <div class="gavoPulseCount__copy">
+                            <p class="gavoPulseCount__kicker">Gavo · Live</p>
+                            <h2 class="gavoPulseCount__title">Så mange har flyttet deres gavekort
+                                ud af skuffen.</h2>
+
+
+                        </div>
+
+                        <div class="gavoPulse" aria-live="polite">
+                            <svg class="gavoPulse__ring" viewBox="0 0 120 120" aria-hidden="true">
+                                <circle class="gavoPulse__track" cx="60" cy="60" r="46"></circle>
+                                <circle class="gavoPulse__progress" cx="60" cy="60" r="46"></circle>
+                            </svg>
+
+                            <div class="gavoPulse__value" id="gavoPulseValue">–</div>
+                            <div class="gavoPulse__meta" id="gavoPulseMeta">Henter data…</div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <!-- ABOUT -->
+                <section class="aboutSplit" id="about">
+                    <div class="wrap aboutSplit__grid">
+
+                        <!-- Left -->
+                        <div class="aboutSplit__left">
+                            <h2 class="aboutSplit__headline">
+                                Vi gør gavekort<br/>
+                                nemme at bruge —<br/>
+                                og svære at glemme.
+                            </h2>
+                        </div>
+
+                        <!-- Right -->
+                        <div class="aboutSplit__right">
+                            <p class="aboutSplit__lead">
+                                Vores mission er enkel: at give alle muligheden for at gøre deres gavekort digitale.
+                            </p>
+
+                            <p class="aboutSplit__text">
+                                Gavo er bygget så simpelt som muligt. Har dit gavekort en stregkode eller QR-kode, kan det gemmes i appen —
+                                uanset om det er fra en stor kæde eller en lille lokal butik.
+                            </p>
+
+                            <p class="aboutSplit__text">
+                                Vi startede Gavo, fordi gavekort alt for ofte ender i en skuffe, i en taske eller mellem gamle kvitteringer.
+                                Ikke fordi folk ikke vil bruge dem, men fordi overblikket forsvinder i hverdagen.
+                            </p>
+
+                            <p class="aboutSplit__text">
+                                Derfor har vi fokuseret på et minimalistisk design og en oplevelse, der bare fungerer:
+                                Ét sted. Ét overblik. Klar når du skal bruge det.
+                            </p>
+
+                            <p class="aboutSplit__closing">
+                                Kort sagt: Vi vil gøre det lige så nemt at bruge et gavekort, som det er at modtage det.
+                            </p>
+
+
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <!-- SECTION 2: Feature (matches reference) -->
+    <section class="feature2" id="about">
+        <div class="wrap feature2__grid">
+
+            <!-- Left: phone + block -->
+            <div class="feature2__visual" aria-label="App preview">
+                <div class="feature2__block" aria-hidden="true"></div>
+
+                <div class="feature2__phone phone">
+                    <!-- Udskift billedet her -->
+                    <img src="IMG_1082.PNG" alt="Gavo app – feature preview" />
+                </div>
+            </div>
+
+            <!-- Right: copy -->
+            <div class="feature2__copy">
+                <h2 class="feature2__title">
+                    Tilføj dit gavekort
+                </h2>
+
+                <p class="feature2__text">
+                    Tilføj dine gavekort ved at scanne eller indtaste koden.
+                    Alt bliver samlet ét sted, så du altid har dem lige ved hånden.
+                </p>
+
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 3: Feature (mirrored) -->
+    <section class="feature3" id="features">
+        <div class="wrap feature3__grid">
+
+            <!-- Left: copy -->
+            <div class="feature3__copy">
+                <h2 class="feature3__title">Samlet overblik<br/>på få sekunder</h2>
+
+                <p class="feature3__text">
+                    Skriv jeres tekst her. Hold den kort, konkret og troværdig. Beskriv én kerneværdi og én konkret
+                    situation, hvor appen gør det lettere.
+                </p>
+
+
+            </div>
+
+            <!-- Right: phone + block -->
+            <div class="feature3__visual" aria-label="App preview">
+                <div class="feature3__block" aria-hidden="true"></div>
+
+                <div class="feature3__phone phone">
+                    <!-- Udskift billedet her -->
+                    <img src="IMG_1081.PNG" alt="Gavo app – feature preview" />
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cardDetail" id="card-detail">
+        <div class="wrap cardDetail__grid">
+
+            <!-- Left: visual -->
+            <div class="cardDetail__visual" aria-label="Gavo app – gavekort detaljer">
+                <div class="cardDetail__block" aria-hidden="true"></div>
+
+                <div class="cardDetail__phone phone">
+                    <img src="Skærmbillede%202026-02-16%20kl.%2000.53.39.png" alt="Gavekort med saldo, udløbsdato og stregkode i Gavo" />
+                </div>
+            </div>
+
+            <!-- Right: copy -->
+            <div class="cardDetail__copy">
+                <p class="cardDetail__kicker">Gavekort · Overblik</p>
+
+                <h2 class="cardDetail__title">
+                    Scan i butikken
+                </h2>
+
+                <p class="cardDetail__text">
+                    Se saldo, udløbsdato og stregkode samlet ét sted.
+                    Redigér oplysninger på få sekunder, så dit gavekort altid er klar ved betaling.
+                </p>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contactSection">
+        <div class="contactSection__inner">
+
+            <h2 class="contactSection__title">Kontakt</h2>
+
+            <p class="contactSection__meta">
+                MineGavekort I/S · Danmark ·
+                <a href="mailto:contact@gavo.dk">contact@gavo.dk</a>
+            </p>
+
+            <form class="contactForm">
+
+                <div class="contactForm__row">
+                    <div class="contactForm__field">
+                        <label for="name">Navn</label>
+                        <input type="text" id="name" />
+                    </div>
+
+                    <div class="contactForm__field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" />
+                    </div>
+                </div>
+
+                <div class="contactForm__field">
+                    <label for="message">Besked</label>
+                    <textarea id="message" rows="5"></textarea>
+                </div>
+
+                <button type="submit" class="btnPrimary">Send</button>
+
+            </form>
+        </div>
+    </section>
+
+</main>
+<footer class="siteFooter" role="contentinfo">
+    <div class="wrap siteFooter__inner">
+        <div class="siteFooter__left">
+            <a class="siteFooter__link" href="privacy.html">Privatliv</a>
+            <span class="siteFooter__sep">·</span>
+            <a class="siteFooter__link" href="terms.html">Vilkår</a>
+        </div>
+
+        <div class="siteFooter__right">
+            <p class="siteFooter__meta">
+                © 2026 Gavo · MineGavekort I/S · Ulrik Birchs Allé 5 · Danmark · CVR: 45809382
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
